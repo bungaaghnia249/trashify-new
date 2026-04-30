@@ -1,8 +1,5 @@
 # ♻️ Trashify-New — Sistem Manajemen Sampah (Laravel)
 
-[![Laravel Version](https://img.shields.io/badge/Laravel-11.x-red.svg)](https://laravel.com)
-[![PHP Version](https://img.shields.io/badge/PHP-8.2%2B-blue.svg)](https://php.net)
-
 **Trashify** adalah platform digital untuk mengelola setoran sampah masyarakat secara efisien menggunakan framework Laravel. Project ini dibangun untuk menjembatani pengepul dengan masyarakat sekitar.
 
 ---
@@ -15,19 +12,6 @@ Trashify memungkinkan pengguna atau admin untuk mencatat setiap setoran sampah y
 * **Pencatatan Setoran:** Input data sampah berdasarkan jenis dan berat.
 * **Riwayat Transaksi:** Melihat list data sampah yang sudah masuk.
 * **Manajemen User:** Pengelolaan data nasabah atau pengguna aplikasi.
-
----
-
-## 🚀 Tech Stack
-
-| Layer | Teknologi |
-| :--- | :--- |
-| **Framework** | Laravel 11 |
-| **Bahasa** | PHP 8.2+ |
-| **Database** | MySQL / SQLite |
-| **ORM** | Eloquent |
-| **Templating** | Blade Engine |
-| **Frontend** | HTML, CSS, JavaScript |
 
 ---
 
